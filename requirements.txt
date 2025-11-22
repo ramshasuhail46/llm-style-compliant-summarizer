@@ -1,0 +1,14 @@
+# Core Framework
+torch
+# Hugging Face Ecosystem
+transformers
+trl
+datasets
+accelerate
+# Parameter-Efficient Fine-Tuning (PEFT)
+peft
+# 4-bit Quantization (Essential for QLoRA)
+bitsandbytes
+
+openai
+python-dotenv
